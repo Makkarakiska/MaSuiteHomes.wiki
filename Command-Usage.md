@@ -19,7 +19,7 @@ This is a list of commands
 ***
 
 ##### `/sethome <home> [player]` 
-**Permissions:** `masuitehomes.home.set` - permission to set home  
+**Permission:** `masuitehomes.home.set` - permission to set home    
 **Arguments:**
 * `home` name of the home
 * `player` optional parameter to set other player's home
@@ -30,8 +30,7 @@ This is a list of commands
 ***
 
 ##### `/delhome <home> [player]` 
-**Permissions:** `masuitehomes.home.delete` - permission to set home
- 
+**Permission:** `masuitehomes.home.delete` - permission to set home  
 **Arguments:**
 * `home` name of the home
 * `player` optional parameter to delete other player's home
@@ -42,8 +41,7 @@ This is a list of commands
 ***
 
 ##### `/homes [player]` 
-**Permissions:** `masuitehomes.home.list` - permission to list homes
- 
+**Permission:** `masuitehomes.home.list` - permission to list homes  
 **Arguments:**
 * `player` optional parameter to list other player's homes
     * **Requires** ``masuitehomes.home.list.other`` permission
