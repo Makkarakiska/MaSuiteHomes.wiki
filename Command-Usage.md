@@ -1,6 +1,6 @@
 This is a list of commands
-* Required arguments are marked with <argument>
-* Optional arguments are marked with [argument]
+* Required arguments are marked with `<argument>`
+* Optional arguments are marked with `[argument]`
 
 ***
 
