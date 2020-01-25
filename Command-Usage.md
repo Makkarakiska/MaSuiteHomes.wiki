@@ -1,6 +1,6 @@
 This is a list of commands
-* Required arguments are marked with `<argument>`
-* Optional arguments are marked with `[argument]`
+* Required arguments are marked with `<argument>`.
+* Optional arguments are marked with `[argument]`.
 
 ***
 
@@ -14,7 +14,7 @@ This is a list of commands
 * `player` optional parameter to teleport to other player's home. 
     * **Requires** ``masuitehomes.home.teleport.other`` permission
 
-**Description:** Teleports to the specified home. If player is given, it will teleport to player's home
+**Description:** Teleports to the specified home. If player is given, it will teleport to player's home.
 
 ***
 
