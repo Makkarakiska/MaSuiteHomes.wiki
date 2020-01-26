@@ -3,12 +3,12 @@ These permissions are used across MaSuiteHomes. For detailed usage please check 
 ### Permissions
 | Permission node  | Description |
 | ------------- | ------------- |
-| masuitewarps.home.teleport | [`/home` command](https://github.com/masagameplay/MaSuiteHomes/wiki/Command-Usage#home-home-player) |
-| masuitewarps.home.teleport.other | [`/home` command](https://github.com/masagameplay/MaSuiteHomes/wiki/Command-Usage#home-home-player) |
-| masuitewarps.cooldown.override | [`/home` command](https://github.com/masagameplay/MaSuiteHomes/wiki/Command-Usage#home-home-player) |
-| masuitewarps.home.set | [`/sethome` command](https://github.com/masagameplay/MaSuiteHomes/wiki/Command-Usage#sethome-home-player) |
-| masuitewarps.home.set.other | [`/sethome` command](https://github.com/masagameplay/MaSuiteHomes/wiki/Command-Usage#sethome-home-player) |
-| masuitewarps.home.delete | [`/delhome` command](https://github.com/masagameplay/MaSuiteHomes/wiki/Command-Usage#delhome-home-player) |
-| masuitewarps.home.delete.other | [`/delhome` command](https://github.com/masagameplay/MaSuiteHomes/wiki/Command-Usage#delhome-home-player) |
-| masuitewarps.home.list | [`/homes` command](https://github.com/masagameplay/MaSuiteHomes/wiki/Command-Usage#homes-player) |
-| masuitewarps.home.list.other | [`/homes` command](https://github.com/masagameplay/MaSuiteHomes/wiki/Command-Usage#homes-player) |
+| masuitehomes.home.teleport | [`/home` command](https://github.com/masagameplay/MaSuiteHomes/wiki/Command-Usage#home-home-player) |
+| masuitehomes.home.teleport.other | [`/home` command](https://github.com/masagameplay/MaSuiteHomes/wiki/Command-Usage#home-home-player) |
+| masuitehomes.cooldown.override | [`/home` command](https://github.com/masagameplay/MaSuiteHomes/wiki/Command-Usage#home-home-player) |
+| masuitehomes.home.set | [`/sethome` command](https://github.com/masagameplay/MaSuiteHomes/wiki/Command-Usage#sethome-home-player) |
+| masuitehomes.home.set.other | [`/sethome` command](https://github.com/masagameplay/MaSuiteHomes/wiki/Command-Usage#sethome-home-player) |
+| masuitehomes.home.delete | [`/delhome` command](https://github.com/masagameplay/MaSuiteHomes/wiki/Command-Usage#delhome-home-player) |
+| masuitehomes.home.delete.other | [`/delhome` command](https://github.com/masagameplay/MaSuiteHomes/wiki/Command-Usage#delhome-home-player) |
+| masuitehomes.home.list | [`/homes` command](https://github.com/masagameplay/MaSuiteHomes/wiki/Command-Usage#homes-player) |
+| masuitehomes.home.list.other | [`/homes` command](https://github.com/masagameplay/MaSuiteHomes/wiki/Command-Usage#homes-player) |
