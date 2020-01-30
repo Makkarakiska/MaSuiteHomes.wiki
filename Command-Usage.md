@@ -19,7 +19,11 @@ This is a list of commands
 ***
 
 ##### `/sethome <home> [player]` 
-**Permission:** `masuitehomes.home.set` - permission to set home    
+**Permissions:**    
+* `masuitehomes.home.set` - permission to set home  
+* `masuitehomes.home.limit.global.LIMIT` - limits player's global home amount (Replace `LIMIT` with a number). Use `*` to give unlimited homes  
+* `masuitehomes.home.limit.server.LIMIT` - limits player's server home amount (Replace `LIMIT` with a number). Use `*` to give unlimited homes
+ 
 **Arguments:**
 * `home` name of the home
 * `player` optional parameter to set other player's home
