@@ -8,7 +8,8 @@ This is a list of commands
 **Permissions:** 
 * `masuitehomes.home.teleport` - permission to teleport to home
 * `masuitehomes.cooldown.override` - permission to override cooldown
- 
+* `masuitehomes.warmup.override` - permission to override cooldown
+
 **Arguments:**
 * `home` name of the home
 * `player` optional parameter to teleport to other player's home. 
