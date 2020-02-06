@@ -6,6 +6,7 @@ These permissions are used across MaSuiteHomes. For detailed usage please check 
 | masuitehomes.home.teleport | [`/home` command](https://github.com/masagameplay/MaSuiteHomes/wiki/Command-Usage#home-home-player) |
 | masuitehomes.home.teleport.other | [`/home` command](https://github.com/masagameplay/MaSuiteHomes/wiki/Command-Usage#home-home-player) |
 | masuitehomes.cooldown.override | [`/home` command](https://github.com/masagameplay/MaSuiteHomes/wiki/Command-Usage#home-home-player) |
+| masuitehomes.warmup.override | [`/home` command](https://github.com/masagameplay/MaSuiteHomes/wiki/Command-Usage#home-home-player) |
 | masuitehomes.home.set | [`/sethome` command](https://github.com/masagameplay/MaSuiteHomes/wiki/Command-Usage#sethome-home-player) |
 | masuitehomes.home.limit.global.LIMIT| [`/sethome` command](https://github.com/masagameplay/MaSuiteHomes/wiki/Command-Usage#sethome-home-player) |
 | masuitehomes.home.limit.server.LIMIT| [`/sethome` command](https://github.com/masagameplay/MaSuiteHomes/wiki/Command-Usage#sethome-home-player) |
