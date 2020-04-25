@@ -8,12 +8,12 @@ These files are used to configure MaSuiteHomes.
 
 # Index
 ### `messages.yml`
-* [`home-limit-reached`](https://github.com/masagameplay/MaSuiteCore/wiki/Configuration:-BungeeCord#player-not-online)
-* [`home-not-found`](https://github.com/masagameplay/MaSuiteCore/wiki/Configuration:-BungeeCord#player-not-online)
-* [`home-hover-text`](https://github.com/masagameplay/MaSuiteCore/wiki/Configuration:-BungeeCord#player-not-online)
-* [`player-not-found`](https://github.com/masagameplay/MaSuiteCore/wiki/Configuration:-BungeeCord#player-not-online)
-* [`home`](https://github.com/masagameplay/MaSuiteCore/wiki/Configuration:-BungeeCord#player-not-online)
-* [`homes`](https://github.com/masagameplay/MaSuiteCore/wiki/Configuration:-BungeeCord#player-not-online)
+* [`home-limit-reached`](https://github.com/masagameplay/MaSuiteHomes/wiki/Configuration%3A-BungeeCord#home-limit-reached)
+* [`home-not-found`](https://github.com/masagameplay/MaSuiteHomes/wiki/Configuration%3A-BungeeCord#home-not-found)
+* [`home-hover-text`](https://github.com/masagameplay/MaSuiteHomes/wiki/Configuration%3A-BungeeCord#home-hover-text)
+* [`player-not-found`](https://github.com/masagameplay/MaSuiteHomes/wiki/Configuration%3A-BungeeCord#player-not-found)
+* [`home`](https://github.com/masagameplay/MaSuiteHomes/wiki/Configuration%3A-BungeeCord#home)
+* [`homes`](https://github.com/masagameplay/MaSuiteHomes/wiki/Configuration%3A-BungeeCord#home)
 
 ***
 
