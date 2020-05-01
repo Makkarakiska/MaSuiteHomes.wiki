@@ -1,9 +1,7 @@
 ### Requirements
 * You need a MySQL server.
 * You need to download the latest version of MaSuiteCore from [here](https://www.spigotmc.org/resources/60037/).
-    * If you are using [dev builds](https://ci.codemc.io/job/masagameplay/job/MaSuiteCore/) or [rewrites](https://ci.codemc.io/job/masagameplay/job/MaSuiteCore%20Rewrite/) please download the latest version from [Jenkins](https://ci.codemc.io/job/masagameplay/)
 * You need to have a BungeeCord (or Waterfall) network.
-* You need to put the files both in Spigot's and BungeeCord's plugins folder.
 
 ***
 
